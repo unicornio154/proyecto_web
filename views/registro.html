@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro de Usuario</title>
+    <!-- Archivo JS que contiene las validaciones del formulario -->
+    <script src="../js/validaciones.js"></script>
+</head>
+<body>
+
+<!-- Título principal -->
+<h2>Registro de Usuario</h2>
+
+<!-- Formulario que envía los datos a registro.php -->
+<!-- onsubmit ejecuta la función validarRegistro() antes de enviar -->
+<form action="../php/registro.php" method="POST" onsubmit="return validarRegistro()">
+    
+    <!-- Campo para ingresar el nombre -->
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" id="nombre"><br><br>
+
+    <!-- Campo para ingresar el correo -->
+    <label>Correo:</label><br>
+    <input type="email" name="correo" id="correo"><br><br>
+
+    <!-- Campo para ingresar la contraseña -->
+    <label>Contraseña:</label><br>
+    <input type="password" name="password" id="password"><br><br>
+
+    <!-- Botón para enviar el formulario -->
+    <button type="submit">Registrarse</button>
+
+</form>
+
+<br>
+
+<!-- Enlace para ir a la página de inicio de sesión -->
+<a href="login.html">Ir a Login</a>
+
+</body>
+</html>
